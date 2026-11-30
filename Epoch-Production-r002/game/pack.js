@@ -104,7 +104,7 @@ registerStudentPack({
       "speaker": "The Oracle",
       "lines": [
         "Welcome to Epoch! The Tower Sentinel waits northeast of town.",
-        "Use WASD or arrows to walk. Press E at a road to explore.",
+        "Use WASD or arrows to walk. Press E at a road to explore!",
         "In battle: 1 attacks, 2 uses a healing herb, 3 escapes ordinary enemies.",
         "The inn restores HP for 3 gold; the shop sells herbs for 3 gold.",
         "Defeat the sentinel, then return to town. Use the save station to save RPG stats.",
