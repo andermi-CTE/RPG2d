@@ -3,7 +3,7 @@
 // The shared class engine still owns input, scenes, town and the frame loop.
 (() => {
   'use strict';
-  const RULES = { startHP: 24, attack: 6, heal: 12, innCost: 3, herbCost: 3,
+  const RULES = { startHP: 24, attack: 10, heal: 12, innCost: 3, herbCost: 3,
     encounterSteps: 14, enemies: [
       { name: 'Moss Imp', hp: 10, attack: 3, xp: 4, gold: 3, color: '#64b854' },
       { name: 'Dusk Moth', hp: 14, attack: 4, xp: 6, gold: 4, color: '#aa78d5' }
