@@ -57,7 +57,7 @@ registerStudentPack({
         "name": "east road",
         "levelId": "epoch_teacher_level",
         "tileX": 26,
-        "tileY": 8
+        "tileY": 4
       },
       {
         "type": "npc",
