@@ -64,8 +64,8 @@ registerStudentPack({
         "id": "elder",
         "name": "Town hall",
         "dialogueKey": "mission",
-        "tileX": 7,
-        "tileY": 5
+        "tileX": 15,
+        "tileY": 15
       },
       {
         "type": "npc",
