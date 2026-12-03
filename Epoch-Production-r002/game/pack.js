@@ -104,8 +104,9 @@ registerStudentPack({
       "speaker": "The Oracle",
       "lines": [
         "Welcome to Epoch! The Tower Sentinel waits northeast of town.",
-        "The purple squares are the portals out of town.",
-        "The player must adventure to the tower, defeat the sentinel,,",
+        "The purple squares are the portals out of town",
+        "While you travel to the tower, you may encounter enemies",
+        "The player must adventure to the tower, defeat the sentinel,",
         "and return to town, or press R, to beat the game.",
         "Use WASD or arrows to walk. Press E at a road to explore!", 
         "If you get stuck then press R to restart the level!",
