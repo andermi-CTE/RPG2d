@@ -1,10 +1,10 @@
-// EPOCH: Core Patrol. Edit your home, dialogue, and game here.
+// Tanks of Epoch. Edit your home, dialogue, and game here.
 // Week 17: type your GAME_ART block above registerStudentPack.
 registerStudentPack({
   "schemaVersion": 1,
   "manifest": {
     "id": "epoch_patrol",
-    "name": "Epoch: Core Patrol",
+    "name": "Tanks of Epoch",
     "author": "Michael Anderson",
     "description": "Recover the repair core, clear two turrets and reach the exit.",
     "iconColor": "yellow",
@@ -37,7 +37,7 @@ registerStudentPack({
       {
         "type": "portal",
         "id": "mission",
-        "name": "Core Patrol",
+        "name": "Tanks of Epoch",
         "levelId": "epoch_patrol_level",
         "tileX": 14,
         "tileY": 4,
@@ -86,7 +86,7 @@ registerStudentPack({
   "level": {
     "id": "epoch_patrol_level",
     "mode": "topdown",
-    "name": "Core Patrol",
+    "name": "Tanks of Epoch",
     "width": 960,
     "height": 640,
     "spawn": {

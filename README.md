@@ -1,6 +1,6 @@
-# RPG2d — Epoch: Core Patrol
+# Tanks of Epoch
 
-Core Patrol is the active teacher demonstration for Week 17.
+Tanks of Epoch is the active teacher demonstration for Week 17.
 
 ## Start Monday
 
@@ -18,3 +18,5 @@ The Week 17 artwork entries customize your home, not the shooter arena.
 `Epoch-Production-r002` is the unchanged RPG version, including your Oracle dialogue and RPG rules. To revisit it, open `Epoch-Production-r002/START-HERE.html`. A separate dated ZIP backup is also saved in the teacher project's Google Drive folder **RPG - Saved for Later**.
 
 No student project files are included or changed by this update.
+
+The folder remains named Epoch-Core-Patrol so the Week 17 directions keep working. Core Patrol in those materials refers to Tanks of Epoch.

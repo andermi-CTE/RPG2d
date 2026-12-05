@@ -1,4 +1,4 @@
-EPOCH: CORE PATROL
+TANKS OF EPOCH
 Open START-HERE.html, then Play the game.
 In VS Code, open this Epoch-Core-Patrol folder. Edit game/pack.js and preview game/index.html.
 Graphics support and assets are included. Type GAME_ART yourself during Week 17.
