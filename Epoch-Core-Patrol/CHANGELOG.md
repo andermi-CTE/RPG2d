@@ -1,5 +1,12 @@
 # Tanks of Epoch
 
+## 1.1.1 — 2026-12-05
+
+- Aligned the complete Week 17 teacher materials with the full asset catalog, from Monday installation through Friday preparation for the December 17 test.
+- Added a teacher-only Week 17 PDF snapshot: five daily folders, each with slides, detailed Student Instructions, and a two-question multiple-choice exit ticket.
+- Updated Thursday review and Friday test preparation in the existing teacher Google Drive files. Kept native exit-ticket Docs in Drive.
+- Checked rendered layouts and verified all 15 snapshot PDFs. Game code, student files, and the RPG backup remain unchanged.
+
 ## 1.1.0 — 2026-12-05
 
 - Added 100 original 32 × 32 PNG assets: 50 floors, 25 walls, and five each for NPCs, portals, exits, save points, and review points.
