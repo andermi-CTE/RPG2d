@@ -13,7 +13,13 @@ Move with WASD or arrows. Interact with E/Enter. In the shooter, hold F to fire,
 
 The Week 17 artwork entries customize your home, not the shooter arena.
 
-## RPG saved for later
+## Full asset catalog
+
+Open `Epoch-Core-Patrol/game/asset-library.html` to browse 100 new 32 × 32 PNG assets: 50 floors, 25 walls, and five each for NPCs, portals, exits, save points, and optional review points. Filter by theme, preview your home, and type the displayed `GAME_ART` block into `game/pack.js`. The catalog works offline and does not modify your files. Existing 18 lesson images remain available.
+
+The game only requests artwork referenced by a rendered role. It does not load the catalog or scan the assets folder. Missing artwork settings retain the original shapes; the player stays a square. The catalog itself loads preview images only when you open it separately. No service worker precaches the library.
+
+## RPG backup
 
 `Epoch-Production-r002` is the unchanged RPG version, including your Oracle dialogue and RPG rules. To revisit it, open `Epoch-Production-r002/START-HERE.html`. A separate dated ZIP backup is also saved in the teacher project's Google Drive folder **RPG - Saved for Later**.
 
